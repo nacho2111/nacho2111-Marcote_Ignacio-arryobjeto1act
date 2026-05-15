@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <title>Liquidación de Sueldos</title>
+  <style>
+    .rojo { color: red; }
+    .azul { color: blue; }
+  </style>
+</head>
+<body>
+
+  <h2>Liquidación de Sueldos</h2>
+
+  <b>Ingresar Empleado</b><br><br>
+<form id="mi-form">
+  Nombre y Apellido: <input type="text" id="inp-nombre"><br><br>
+  Categoría:
+  <input type="radio" name="cat" value="A"> A
+  <input type="radio" name="cat" value="B"> B
+  <input type="radio" name="cat" value="C"> C
+  <br><br>
+  Antigüedad (años): <input type="number" id="inp-ant" min="0"><br><br>
+
+  <input type="button" value="Agregar" onclick="agregarEmpleado()">
+  <input type="button" value="Limpiar" onclick="limpiarForm()">
+  <br>
+  </form>
+  <span id="msg-form" style="color:red;"></span>
+
+  <br><br>
+  <hr>
+
+  <b>Consultas</b><br><br>
+
+  <input type="button" value="Todos los empleados"      onclick="mostrarTodos()">
+  <input type="button" value="Liquidación Categoría A"  onclick="mostrarCatA()">
+  <input type="button" value="Sueldo neto Cat. C"       onclick="mostrarNetoC()">
+  <input type="button" value="Cantidad por categoría"   onclick="mostrarCantCat()">
+  <input type="button" value="Netos > $1200"            onclick="mostrarNetos1200()">
+  <input type="button" value="Antigüedad > 6 años"      onclick="mostrarAnt6()">
+
+  <br><br>
+  <hr>
+
+  <b>Buscar empleado</b><br><br>
+
+  Nombre: <input type="text" id="inp-buscar">
+  <input type="button" value="Buscar" onclick="buscarEmpleado()">
+  <br>
+  <span id="msg-buscar" style="color:red;"></span>
+
+  <br><br>
+  <hr>
+
+  <h3 id="titulo-tabla"></h3>
+  <div id="tabla-body"></div>
+  <div id="resumen-cat"></div>
+
+  <script src="liquidacion.js"></script>
+</body>
+</html>
